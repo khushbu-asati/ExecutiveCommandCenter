@@ -39,7 +39,7 @@ export default function Analytics() {
       </div>
       <div className="border mt-4 p-4 rounded-lg w-full hover:shadow-lg transition-shadow">
         <div className="flex flex-col items-start gap-4 w-full">
-          <h3 className="font-bold text-base text-black">
+          <h3 className="font-bold text-base text-black text-left">
             Recent Activities & AI Insights
           </h3>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 w-full">
@@ -53,10 +53,10 @@ export default function Analytics() {
                     <div className="flex justify-between items-center w-full gap-3 bg-gray-50 p-2 rounded">
                       <Activity className="text-blue-600" size={18} />
                       <div className="flex flex-col items-start w-full">
-                        <h3 className="font-semibold text-sm text-black">
+                        <h3 className="font-semibold text-sm text-black text-left">
                           {item.title}
                         </h3>
-                        <span className="text-sm">
+                        <span className="text-sm text-left">
                           {item.timeEdited} . {item.details}
                         </span>
                         <div className="flex w-full"></div>
@@ -77,7 +77,7 @@ export default function Analytics() {
                     className="flex items-center gap-2 bg-blue-100 text-blue-600 p-2 rounded"
                   >
                     <Bot className="text-blue-600" size={18} />
-                    <h3 className="text-sm">{item.title}</h3>
+                    <h3 className="text-sm text-left">{item.title}</h3>
                   </div>
                 ))}
               </div>
