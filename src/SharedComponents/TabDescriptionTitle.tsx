@@ -21,7 +21,7 @@ export default function TabDescriptionTitle({
     <div className="flex gap-6 flex-col">
       <div className="flex items-center gap-2 text-lg font-semibold text-black">
         <Icon className={iconClass} size={20} />
-        <h3 className="text-lg font-bold text-black">
+        <h3 className="text-lg font-bold text-black text-left">
           {tabTitle} for {USER_DETAILS.name}
         </h3>
       </div>
@@ -34,8 +34,8 @@ export default function TabDescriptionTitle({
               <Icon className="text-white" size={20} />
             </div>
             <div className="flex flex-col items-start">
-              <h4 className="text-lg font-bold text-black">{title}</h4>
-              <div className="text-sm text-zinc-500">
+              <h4 className="text-lg font-bold text-black text-left">{title}</h4>
+              <div className="text-sm text-zinc-500 text-left">
                 AI-powered {subtitle} for {USER_DETAILS.name}
               </div>
             </div>

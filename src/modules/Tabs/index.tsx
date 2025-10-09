@@ -3,6 +3,9 @@ import { TABS_LIST } from "../../Constant/tabs";
 
 export default function TabsRoot() {
   const [selected, setSelected] = useState(0);
+
+  const SelectedTabContent = TABS_LIST[selected].description;
+
   return (
     <div className="p-1">
       <div className="p-5 border-2 bg-white rounded inset-shadow-sm">
@@ -25,7 +28,7 @@ export default function TabsRoot() {
           ))}
         </div>
         <div className="mt-4 text-zinc-500 text-sm min-h-[24px]">
-          {TABS_LIST[selected].description()}
+          {SelectedTabContent ? <SelectedTabContent /> : null}
         </div>
       </div>
     </div>
